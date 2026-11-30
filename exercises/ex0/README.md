@@ -3,7 +3,7 @@
 
 
 ## Customer Situation
-<p align="justify">In this hands-on session, you will work with the fictional company <b>CONSAREA Inc.</b>, a global manufacturer and distributor of premium pencils. CONSAREA is currently running on <b>SAP S/4HANA FOUNDATION 2025 FPS01</b> and has decided to migrate its SAP landscape to <b>RISE with SAP</b> in the <b>Private Cloud Environment</b>.</p>
+<p align="justify">In this hands-on session, you will work with the fictional company <b>CONSAREA Inc.</b>, a global manufacturer and distributor of premium pencils. CONSAREA is currently running on <b>SAP S/4HANA FOUNDATION 2025 FPS02</b> and has decided to migrate its SAP landscape to <b>RISE with SAP</b> in the <b>Private Cloud Environment</b>.</p>
 
 <p align="justify">Like many real-world enterprises, CONSAREA aims to modernize its SAP landscape while minimizing business disruption and reducing migration risks. To support this transition, the company has engaged <b>CONSAREA Services</b>, a subsidiary of CONSAREA Inc., as its <b>migration partner</b>. Together, they have chosen the <b>RISE with SAP system transition workbench</b> as a guided approach to managing and executing the migration process.</p>
 
@@ -29,7 +29,7 @@
 ## Landscape Overview
 <p align="justify">The following diagram illustrates the <b>hands-on system landscape</b> and the shared services used throughout this session.</p>
 
-<p align="justify">Each participant works in a <b>dedicated lab environment</b> consisting of a <b>Source System</b> running <b>SAP S/4HANA FOUNDATION 2025 FPS01</b>, a <b>Migration Server</b> hosting the <b>RISE with SAP system transition workbench</b>, and a <b>Target System</b> based on <b>SAP S/4HANA FOUNDATION 2025 FPS00</b> (Skeleton System).</p>
+<p align="justify">Each participant works in a <b>dedicated lab environment</b> consisting of a <b>Source System</b> running <b>SAP S/4HANA FOUNDATION 2025 FPS02</b>, a <b>Migration Server</b> hosting the <b>RISE with SAP system transition workbench</b>, and a <b>Target System</b> based on <b>SAP S/4HANA FOUNDATION 2025 FPS00</b> (Skeleton System).</p>
 
 <p align="justify">Shared services include <b>SAP HANA Cockpit</b> for database administration and <b>SAP Joule for Consultants</b> for AI-assisted migration guidance. <b>SAP Cloud Identity Services</b> enables <b>Single Sign-On (SSO)</b> for these applications.</p><br>
 
