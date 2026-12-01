@@ -14,17 +14,17 @@ This exercise consists of the following sub-exercises:
 
 > **ℹ️ NOTE**: The following screenshots illustrate how the planning process can be performed manually in SAP Maintenance Planner. They are provided for informational purposes only. No manual action is required for this hands-on session.
 
-Review the following preparation completed for this hands-on session:<br>
+The following steps illustrate the maintenance planning process and its outcome:<br>
 1.  In **SAP Maintenance Planner**, a transition plan can be created for the source system, in our example **DEV**, by selecting **Plan a Transition to RISE**.<br><br>
     ![](images/Screenshot-1-01.png)<br>
 
 2.  Based on the maintenance plan, SAP Maintenance Planner determines the required **software components** and provides the corresponding **Download Files** selection.<br><br>
     ![](images/Screenshot-1-02.png)<br>
 
-3.  The **Maintenance Planner Transaction ID** identifies the maintenance plan and enables the workbench to retrieve the information required for the subsequent software download.<br><br>
+3.  The **Maintenance Planner Transaction ID** identifies the maintenance plan and enables the workbench to retrieve the information required for the subsequent software download. The screenshot below shows the automatically generated transaction for our source system **DEV**.<br><br>
     ![](images/Screenshot-1-03.png)<br>
 
-4.  For this hands-on session, the maintenance plan is created automatically by the workbench. You can therefore proceed directly to **Exercise 2.2 – Download Required Software**.<br><br><br>
+4.  No further action is required in SAP Maintenance Planner. Proceed directly to **Exercise 2.2 – Download Required Software**.<br><br><br>
 
 
 ## Exercise 2.2 – Download Required Software
