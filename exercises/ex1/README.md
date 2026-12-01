@@ -54,55 +54,59 @@ Follow these steps to complete the exercise:<br>
 2.  In the **Confirm Task Initiation** dialog, choose **Start** to initiate the prerequisite checks.<br><br>
     ![](images/Screenshot-2-02.png)<br>
 
-3.  The workbench automatically collects the required system parameters and connection details.<br>
-4.  On the **Parameter Summary** page, review the preconfigured values retrieved from the vault. Leave **Change Parameter Values** unchecked and choose **Next** to continue with the existing configuration.<br><br>
+
+3.  On the **Retrieve Maintenance Planner Transaction** page, a maintenance plan is required to download the software for the intermediate system on the Migration VM. Select the option **Create Minimal Maintenance Plan** and choose **Next** to proceed.<br><br>
+    ![](images/Screenshot-2-02-1.png)<br>
+
+4.  The workbench automatically collects the required system parameters and connection details.<br>
+5.  On the **Parameter Summary** page, review the preconfigured values retrieved from the vault. Leave **Change Parameter Values** unchecked and choose **Next** to continue with the existing configuration.<br><br>
     ![](images/Screenshot-2-03.png)<br>
 
-5.  The workbench analyzes the source and target systems and identifies the supported migration scenario. In our case, it detects an **SAP HANA scale-up (single-node) source system and an SAP HANA scale-up (single-node) target system**.<br>
-6.  Review the detected system configuration, select the confirmation checkbox [1], and choose **Next** [2] to proceed.<br><br>
+6.  The workbench analyzes the source and target systems and identifies the supported migration scenario. In our case, it detects an **SAP HANA scale-up (single-node) source system and an SAP HANA scale-up (single-node) target system**.<br>
+7.  Review the detected system configuration, select the confirmation checkbox [1], and choose **Next** [2] to proceed.<br><br>
     ![](images/Screenshot-2-04.png)<br>
 
-7.  The workbench continues processing the prerequisite checks and presents the initial **SAP HANA Validation** requirements.<br>
-8.  Review the listed requirements, including transport management, network connectivity, and the ports required for SAP HANA replication.<br>
+8.  The workbench continues processing the prerequisite checks and presents the initial **SAP HANA Validation** requirements.<br>
+9.  Review the listed requirements, including transport management, network connectivity, and the ports required for SAP HANA replication.<br>
 
     > **ℹ️ NOTE**: The required network connections and ports have already been configured and verified in our hands-on landscape. No additional network configuration is necessary.
 
-9.  Choose **Next** to continue.<br><br>
+10. Choose **Next** to continue.<br><br>
     ![](images/Screenshot-2-05.png)<br>
 
-10. The workbench identifies a configuration issue in the **source SAP HANA database**.<br><br>
+11. The workbench identifies a configuration issue in the **source SAP HANA database**.<br><br>
     The parameter `system_replication/enable_log_retention` must be set to **on** to support tenant replication.<br><br>
     ![](images/Screenshot-2-06.png)<br>
 
-11. Leave the **confirmation checkbox unchecked** for now.<br>
-12. Open [SAP Joule for Consultants](https://twb-5o5qcjut.eu10.sapj4c.cloud.sap/dashboard/joule) and sign in as **DEMOXXX** (replace *XXX* with your seat number, for example **DEMO001**).<br>
+12. Leave the **confirmation checkbox unchecked** for now.<br>
+13. Open [SAP Joule for Consultants](https://twb-5o5qcjut.eu10.sapj4c.cloud.sap/dashboard/joule) and sign in as **DEMOXXX** (replace *XXX* with your seat number, for example **DEMO001**).<br>
 
     > **💡 TIP**: To open this link in a new tab, **right-click** and choose **Open Link in New Tab**.
 
-13. A new conversation opens automatically. Choose **My Experts** and wait for the available experts to load.<br><br>
+14. A new conversation opens automatically. Choose **My Experts** and wait for the available experts to load.<br><br>
     ![](images/Screenshot-2-07.png)<br>
 
-14. In the **Expert Workspace**, locate the **Migration Expert** and choose **Select**.<br>
+15. In the **Expert Workspace**, locate the **Migration Expert** and choose **Select**.<br>
 
     > **💡 TIP:** The expert is activated only in the current chat. If you start a new one, select the expert again.
 
     ![](images/Screenshot-2-08.png)<br>
 
-15. Once the **Migration Expert** is activated, ask the following question:
+16. Once the **Migration Expert** is activated, ask the following question:
 
     ```text
     Why is log retention important for SAP HANA tenant replication, and what happens if it is disabled?
     ```
 
-16. Joule processes your question, which may take a moment. Once the response appears, **review the technical explanation**.<br><br>
+17. Joule processes your question, which may take a moment. Once the response appears, **review the technical explanation**.<br><br>
     ![](images/Screenshot-2-09.png)<br>
 
-17. Joule explains that log retention preserves the **log segments** needed to resynchronize the target database if replication is interrupted. If the required logs are no longer available, **a full data transfer** may be necessary, increasing migration effort and potential downtime.<br>
-18. Now that you understand the importance of log retention, return to the **RISE with SAP system transition workbench**.<br>
-19. Select the confirmation checkbox and choose **Next** to allow the workbench to apply the required configuration automatically.<br><br>
+18. Joule explains that log retention preserves the **log segments** needed to resynchronize the target database if replication is interrupted. If the required logs are no longer available, **a full data transfer** may be necessary, increasing migration effort and potential downtime.<br>
+19. Now that you understand the importance of log retention, return to the **RISE with SAP system transition workbench**.<br>
+20. Select the confirmation checkbox and choose **Next** to allow the workbench to apply the required configuration automatically.<br><br>
     ![](images/Screenshot-2-10.png)<br>
 
-20. Continue with **Exercise 1.3** to verify that the setting has been applied successfully.<br><br><br>
+21. Continue with **Exercise 1.3** to verify that the setting has been applied successfully.<br><br><br>
 
 
 ## Exercise 1.3 - Verify SAP HANA Configuration
