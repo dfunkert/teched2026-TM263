@@ -54,17 +54,16 @@ Follow these steps to complete the exercise:<br>
 2.  In the **Confirm Task Initiation** dialog, choose **Start** to initiate the prerequisite checks.<br><br>
     ![](images/Screenshot-2-02.png)<br>
 
-
-3.  On the **Retrieve Maintenance Planner Transaction** page, a maintenance plan is required to download the software for the intermediate system on the Migration VM. Select the option **Create Minimal Maintenance Plan** and choose **Next** to proceed.<br><br>
-    ![](images/Screenshot-2-02-1.png)<br>
+3.  On the **Retrieve Maintenance Planner Transaction** page, select **Provide Transaction ID** [1], enter `1002731512` [2] in the **Transaction ID** field, and choose **Next** to proceed.<br><br>
+    ![](images/Screenshot-2-03.png)<br>
 
 4.  The workbench automatically collects the required system parameters and connection details.<br>
 5.  On the **Parameter Summary** page, review the preconfigured values retrieved from the vault. Leave **Change Parameter Values** unchecked and choose **Next** to continue with the existing configuration.<br><br>
-    ![](images/Screenshot-2-03.png)<br>
+    ![](images/Screenshot-2-04.png)<br>
 
 6.  The workbench analyzes the source and target systems and identifies the supported migration scenario. In our case, it detects an **SAP HANA scale-up (single-node) source system and an SAP HANA scale-up (single-node) target system**.<br>
 7.  Review the detected system configuration, select the confirmation checkbox [1], and choose **Next** [2] to proceed.<br><br>
-    ![](images/Screenshot-2-04.png)<br>
+    ![](images/Screenshot-2-05.png)<br>
 
 8.  The workbench continues processing the prerequisite checks and presents the initial **SAP HANA Validation** requirements.<br>
 9.  Review the listed requirements, including transport management, network connectivity, and the ports required for SAP HANA replication.<br>
@@ -72,11 +71,11 @@ Follow these steps to complete the exercise:<br>
     > **ℹ️ NOTE**: The required network connections and ports have already been configured and verified in our hands-on landscape. No additional network configuration is necessary.
 
 10. Choose **Next** to continue.<br><br>
-    ![](images/Screenshot-2-05.png)<br>
+    ![](images/Screenshot-2-06.png)<br>
 
 11. The workbench identifies a configuration issue in the **source SAP HANA database**.<br><br>
     The parameter `system_replication/enable_log_retention` must be set to **on** to support tenant replication.<br><br>
-    ![](images/Screenshot-2-06.png)<br>
+    ![](images/Screenshot-2-07.png)<br>
 
 12. Leave the **confirmation checkbox unchecked** for now.<br>
 13. Open [SAP Joule for Consultants](https://twb-5o5qcjut.eu10.sapj4c.cloud.sap/dashboard/joule) and sign in as **DEMOXXX** (replace *XXX* with your seat number, for example **DEMO001**).<br>
@@ -84,13 +83,13 @@ Follow these steps to complete the exercise:<br>
     > **💡 TIP**: To open this link in a new tab, **right-click** and choose **Open Link in New Tab**.
 
 14. A new conversation opens automatically. Choose **My Experts** and wait for the available experts to load.<br><br>
-    ![](images/Screenshot-2-07.png)<br>
+    ![](images/Screenshot-2-08.png)<br>
 
 15. In the **Expert Workspace**, locate the **Migration Expert** and choose **Select**.<br>
 
     > **💡 TIP:** The expert is activated only in the current chat. If you start a new one, select the expert again.
 
-    ![](images/Screenshot-2-08.png)<br>
+    ![](images/Screenshot-2-09.png)<br>
 
 16. Once the **Migration Expert** is activated, ask the following question:
 
@@ -99,12 +98,12 @@ Follow these steps to complete the exercise:<br>
     ```
 
 17. Joule processes your question, which may take a moment. Once the response appears, **review the technical explanation**.<br><br>
-    ![](images/Screenshot-2-09.png)<br>
+    ![](images/Screenshot-2-10.png)<br>
 
 18. Joule explains that log retention preserves the **log segments** needed to resynchronize the target database if replication is interrupted. If the required logs are no longer available, **a full data transfer** may be necessary, increasing migration effort and potential downtime.<br>
 19. Now that you understand the importance of log retention, return to the **RISE with SAP system transition workbench**.<br>
 20. Select the confirmation checkbox and choose **Next** to allow the workbench to apply the required configuration automatically.<br><br>
-    ![](images/Screenshot-2-10.png)<br>
+    ![](images/Screenshot-2-11.png)<br>
 
 21. Continue with **Exercise 1.3** to verify that the setting has been applied successfully.<br><br><br>
 
@@ -200,7 +199,10 @@ Follow these steps to complete the exercise:<br>
     ![](images/Screenshot-5-01.png)<br>
 
 2.  The workbench executes the **Guided Transition Checks** to identify potential migration readiness issues in the source SAP system.<br>
-3.  Review the **Source Guided Transition Checks** results. Of the **23 checks** performed, **3 report Non-Blocking Errors** that require further investigation.<br>
+3.  Review the **Source Guided Transition Checks** results. Of the **23 checks** performed, some report **Non-Blocking Errors**. Three of these require further investigation.<br>
+
+    > **ℹ️ NOTE**: The checks `CHECK_OF_SPAM_VERSION` and `CHECK_OF_ST-PI_COMPONENT` may report additional Non-Blocking Errors due to temporary issues. These findings can safely be ignored for this hands-on session. No corrective action is required.
+
 4.  In the **Checks** section, choose **View logs** for each of the three **Non-Blocking Errors** and review the detailed findings.<br><br>
     ![](images/Screenshot-5-02.png)<br>
 

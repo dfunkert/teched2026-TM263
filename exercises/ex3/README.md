@@ -67,16 +67,20 @@ Follow these steps to complete the exercise:<br>
 Follow these steps to complete the exercise:<br>
 1.  In the **SAP HANA Tenant Copy Cockpit**, under **Uptime**, select **Task 3.2 – Initialize and Monitor SAP HANA Replication**.<br><br>
     ![](images/Screenshot-3-01.png)<br>
+
 2.  In the **Confirm Task Initiation** dialog, choose **Start**.<br>
 3.  The workbench starts the **Collect Inputs** phase and retrieves the required system parameters and connection details.<br>
-4.  On the **Source Database Replication User Credentials** page, leave the default option **Create User Automatically** selected to allow the workbench to create the required replication user in the source SAP HANA SYSTEMDB. No additional credentials are required. Choose **Next** to proceed.<br><br>
-     ![](images/Screenshot-3-01-1.png)<br>
+4.  On the **Source Database Replication User Credentials** page, leave the default option **Create User Automatically** selected and choose **Next** to proceed.<br><br>
 
-5.  On the **Parameter Summary** page, review the preconfigured values, including the **Target Database Host**. Leave **Change Parameter Values** unchecked and choose **Next** to continue with the existing configuration.<br><br>
+    > ℹ️ **NOTE:** The temporary replication user (`SLOCON_REPLICATION_USER`) is automatically created in the source SAP HANA SYSTEMDB and deleted upon completion of the cockpit. For details, see the [SAP Help Portal](https://help.sap.com/docs/SLTOOLSET/940e4b48bd434bcb95db32940d08694f/84f02202b77d4a0987b2fd4388b973d8.html).
+
     ![](images/Screenshot-3-02.png)<br>
 
-6.  During the **Prepare SAP HANA Source Database for Replication** step, the workbench requests confirmation that an up-to-date backup of the source database tenant exists. Select the **confirmation checkbox** and choose **Next** to continue.<br><br>
+5.  On the **Parameter Summary** page, review the preconfigured values, including the **Target Database Host**. Leave **Change Parameter Values** unchecked and choose **Next** to continue with the existing configuration.<br><br>
     ![](images/Screenshot-3-03.png)<br>
+
+6.  During the **Prepare SAP HANA Source Database for Replication** step, the workbench requests confirmation that an up-to-date backup of the source database tenant exists. Select the **confirmation checkbox** and choose **Next** to continue.<br><br>
+    ![](images/Screenshot-3-04.png)<br>
 
 7.  The workbench automatically configures **SAP HANA tenant replication**, prepares the source and target databases, and starts the replication process.<br><br>
     ![](images/Screenshot-3-05.png)<br>
