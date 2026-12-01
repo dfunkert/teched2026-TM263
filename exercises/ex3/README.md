@@ -70,7 +70,7 @@ Follow these steps to complete the exercise:<br>
 
 2.  In the **Confirm Task Initiation** dialog, choose **Start**.<br>
 3.  The workbench starts the **Collect Inputs** phase and retrieves the required system parameters and connection details.<br>
-4.  On the **Source Database Replication User Credentials** page, leave the default option **Create User Automatically** selected and choose **Next** to proceed.<br><br>
+4.  On the **Source Database Replication User Credentials** page, leave the default option **Create User Automatically** selected and choose **Next** to proceed.<br>
 
     > ℹ️ **NOTE:** The temporary replication user (`SLOCON_REPLICATION_USER`) is automatically created in the source SAP HANA SYSTEMDB and deleted upon completion of the cockpit. For details, see the [SAP Help Portal](https://help.sap.com/docs/SLTOOLSET/940e4b48bd434bcb95db32940d08694f/84f02202b77d4a0987b2fd4388b973d8.html).
 
