@@ -9,16 +9,22 @@ This exercise consists of the following sub-exercises:
 <br>
 
 ## Exercise 2.1 – Review Maintenance Planner Preparation
-<p align="justify">In this sub-exercise, you will review the <b>SAP Maintenance Planner</b> preparation completed in advance, including the planned transition to RISE and the required software selection.</p>
+<p align="justify">In this sub-exercise, you will learn how <b>SAP Maintenance Planner</b> is used to determine the software components required for the transition.</p>
+<p align="justify">During the prerequisite checks in <b>Exercise 1</b>, you selected <b>Create Minimal Maintenance Plan</b>, allowing the workbench to automatically request the required maintenance plan from SAP Maintenance Planner.</p>
+
+> **ℹ️ NOTE**: The following screenshots illustrate how the planning process can be performed manually in SAP Maintenance Planner. They are provided for informational purposes only. No manual action is required for this hands-on session.
 
 Review the following preparation completed for this hands-on session:<br>
-1.  In **SAP Maintenance Planner**, we prepared a plan for our source system **DEV** and selected **Plan a Transition to RISE**.<br><br>
+1.  In **SAP Maintenance Planner**, a transition plan can be created for the source system, in our example **DEV**, by selecting **Plan a Transition to RISE**.<br><br>
     ![](images/Screenshot-1-01.png)<br>
 
-2.  Based on this plan, we identified the required **software components** and prepared the corresponding **Download Files** selection.<br><br>
+2.  Based on the maintenance plan, SAP Maintenance Planner determines the required **software components** and provides the corresponding **Download Files** selection.<br><br>
     ![](images/Screenshot-1-02.png)<br>
 
-3.  The resulting **Maintenance Planner Transaction ID** was extracted and stored in the preconfigured vault.<br><br><br>
+3.  The **Maintenance Planner Transaction ID** identifies the maintenance plan and enables the workbench to retrieve the information required for the subsequent software download.<br><br>
+    ![](images/Screenshot-1-03.png)<br>
+
+4.  For this hands-on session, the maintenance plan is created automatically by the workbench. You can therefore proceed directly to **Exercise 2.2 – Download Required Software**.<br><br><br>
 
 
 ## Exercise 2.2 – Download Required Software
